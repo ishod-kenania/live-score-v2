@@ -2,8 +2,7 @@
 // Lecture et ecriture des matchs dans un fichier JSON (data/matchs.json).
 require_once __DIR__ . '/config.php';
 
-class Stockage
-{
+
     public static function fichier(): string
     {
         return dossier_donnees() . '/matchs.json';
