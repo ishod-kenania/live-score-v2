@@ -1,4 +1,4 @@
-const MATCHS = [
+const  = [
   { dom: "Compilateurs", ext: "Routeurs",     sd: 3, se: 1 },
   { dom: "Debuggers",    ext: "Pare-feu",     sd: 2, se: 2 },
   { dom: "Compilateurs", ext: "Debuggers",    sd: 1, se: 0 },
