@@ -12,7 +12,6 @@ function calculerClassement(matchs) {
     if (m.sd > m.se) a.pts += 3;
     else if (m.sd < m.se) b.pts += 3;
     else {
-      a.pts++;
       b.pts++;
     }
   }
